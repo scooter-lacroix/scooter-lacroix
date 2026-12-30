@@ -2,6 +2,10 @@
 
 I build local-first AI coding-agent infrastructure in Rust and consumer AMD/ROCm ML tooling. Currently stress-testing AI models until they apologize.
 
+#### Explore the projects
+- **[LeIndex](https://scooter-lacroix.github.io/LeIndex/)** — code intelligence, source navigation and MCP workflows.
+- **[Rusty Stack](https://scooter-lacroix.github.io/Stan-s-ML-Stack/)** — AMD ML setup, diagnostics and local inference workflows.
+
 #### Local Coding-Agent Stack
 | Project | What it does | Stack |
 | --- | --- | --- |
