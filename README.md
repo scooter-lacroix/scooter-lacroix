@@ -1,40 +1,21 @@
-### Hi, I'm Stan (`scooter-lacroix`)
+# Hi, I'm Stan
 
-I build local-first AI coding-agent infrastructure in Rust and consumer AMD/ROCm ML tooling. Currently stress-testing AI models until they apologize.
+I build Rust tools that make it easier for coding agents to understand a codebase and for developers to run AI workloads on consumer AMD GPUs.
 
-#### Explore the projects
-- **[LeIndex](https://scooter-lacroix.github.io/LeIndex/)** — code intelligence, source navigation and MCP workflows.
-- **[Rusty Stack](https://scooter-lacroix.github.io/Stan-s-ML-Stack/)** — AMD ML setup, diagnostics and local inference workflows.
+## [LeIndex](https://github.com/scooter-lacroix/LeIndex)
 
-#### Local Coding-Agent Stack
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Maestro](https://github.com/scooter-lacroix/Maestro)** | AI-native terminal cockpit and multi-agent workflow orchestrator | Rust |
-| **[LeIndex](https://github.com/scooter-lacroix/LeIndex)** | Program Dependence Graph code intelligence, hybrid semantic search, and MCP server so agents stop burning context grepping repos | Rust |
-| **[Nexus-Memory-System](https://github.com/scooter-lacroix/Nexus-Memory-System)** | Local-first SQLite memory runtime and web UI for Claude Code, Codex, Gemini CLI, and OpenCode | Rust / SQLite |
-| **[sandbox-mcp](https://github.com/scooter-lacroix/sandbox-mcp)** | Isolated code execution and rendering MCP server for Claude Code, Codex, Cursor, and local LLM clients | Python / MCP |
-| **[claude-code-prompt-enhancer](https://github.com/scooter-lacroix/claude-code-prompt-enhancer)** | Prompt structuring and context-enrichment toolkit for Claude Code | Python |
+Give a coding agent the source and callers it needs to reason about a change. LeIndex combines exact and semantic search with a code graph, available through the CLI and MCP.
 
-#### AMD / ROCm ML Tooling
-- **[Stan-s-ML-Stack (Rusty Stack)](https://github.com/scooter-lacroix/Stan-s-ML-Stack)**: Native Rust CLI/TUI installer and performance dashboard for running PyTorch, vLLM, and local LLMs on consumer AMD GPUs without wrestling broken bash scripts.
+[Project site](https://scooter-lacroix.github.io/LeIndex/) · [Try a code-graph query](https://scooter-lacroix.github.io/LeIndex/docs/quickstart.html) · [Releases](https://github.com/scooter-lacroix/LeIndex/releases)
 
-#### Elsewhere
-- X: [@scooter_lacroix](https://x.com/scooter_lacroix)
-- Web: [scooterlacroix.com](https://scooterlacroix.com)
-- YouTube: [@ThePrimeProompter](https://www.youtube.com/@ThePrimeProompter)
+## [Rusty Stack](https://github.com/scooter-lacroix/Stan-s-ML-Stack)
 
+Set up and troubleshoot local AI on a Radeon machine. Rusty Stack brings ROCm and ML component setup, verification, and update planning together in a Rust CLI and terminal UI.
 
+[Project site](https://scooter-lacroix.github.io/Stan-s-ML-Stack/) · [Releases](https://github.com/scooter-lacroix/Stan-s-ML-Stack/releases) · [Crate](https://docs.rs/crate/rusty-stack/0.4.1)
 
+## Related tools
 
-
-
-
-
-
-
-
-
-
-
-
-
+- [Nexus Memory System](https://github.com/scooter-lacroix/Nexus-Memory-System): local SQLite-backed memory for coding agents.
+- [sandbox-mcp](https://github.com/scooter-lacroix/sandbox-mcp): isolated code execution and rendering over MCP.
+- [Prompt Enhancer](https://github.com/scooter-lacroix/claude-code-prompt-enhancer): prompt structure and context enrichment for Claude Code.
